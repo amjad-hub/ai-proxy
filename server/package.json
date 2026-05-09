@@ -1,0 +1,33 @@
+{
+  "name": "proxyvpn-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "dependencies": {
+    "fastify": "^5.2.0",
+    "@fastify/cors": "^10.1.0",
+    "@fastify/jwt": "^9.0.0",
+    "@fastify/rate-limit": "^10.1.0",
+    "pg": "^8.13.0",
+    "drizzle-orm": "^0.41.0",
+    "pino": "^9.6.0",
+    "stripe": "^22.1.1",
+    "@webzaytsev/yookassa-ts-sdk": "^3.2.2",
+    "bcrypt": "^5.1.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "tsx": "^4.19.0",
+    "drizzle-kit": "^0.30.0",
+    "@types/node": "^22.0.0",
+    "@types/bcrypt": "^5.0.0",
+    "@types/pg": "^8.11.0"
+  }
+}

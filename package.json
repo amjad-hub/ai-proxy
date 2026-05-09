@@ -1,0 +1,12 @@
+{
+  "name": "proxyvpn",
+  "private": true,
+  "scripts": {
+    "client:dev": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "server:dev": "cd server && npm run dev",
+    "server:build": "cd server && npm run build",
+    "infra:up": "cd infrastructure && docker compose up -d",
+    "infra:down": "cd infrastructure && docker compose down"
+  }
+}
